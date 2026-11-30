@@ -31,6 +31,7 @@ const email = ref('');
 const lozinka = ref('');
 const potvrda = ref('');
 const greska = ref('');
+const Grad = ref('');
  
 function registriraj() {
   greska.value = '';
