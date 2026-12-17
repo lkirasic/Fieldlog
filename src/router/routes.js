@@ -15,6 +15,8 @@ const routes = [
       { path: 'senzori', component: () => import('@/pages/SensorsPage.vue'),
         meta: { requiresAuth: true } },
       { path: 'profil', component: () => import('@/pages/ProfilePage.vue'),
+        meta: { requiresAuth: true } } ,
+      { path: 'fotografija', component: () => import('@/pages/FotographPage.vue'),
         meta: { requiresAuth: true } }
     ]
   },

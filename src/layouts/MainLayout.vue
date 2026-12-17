@@ -47,7 +47,8 @@ const privateMenu = [
   { label: 'Novo opažanje', to: '/novo-opazanje' },
   { label: 'Detalji opažanja', to: '/opazanje/1' },
   { label: 'Senzori', to: '/senzori' },
-  { label: 'Profil', to: '/profil' }
+  { label: 'Profil', to: '/profil' },
+  { label: 'Fotografija', to: '/fotografija' }
 ];
 function odjavi() {
   logout();
